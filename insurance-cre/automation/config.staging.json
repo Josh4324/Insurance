@@ -1,0 +1,6 @@
+{
+  "schedule": "*/30 * * * * *",
+  "triggerManagerAddress": "0x0000000000000000000000000000000000000000",
+  "chainSelectorName": "ethereum-testnet-sepolia",
+  "callerAddress": "0x0000000000000000000000000000000000000000"
+}
